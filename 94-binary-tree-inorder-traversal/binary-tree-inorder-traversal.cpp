@@ -1,6 +1,6 @@
-
 class Solution {
 public:
+
     vector<int> ans;
 
     void fun(TreeNode* node) {
@@ -15,6 +15,7 @@ public:
     }
 
     vector<int> inorderTraversal(TreeNode* root) {
+        ans.clear();
         fun(root);
         return ans;
     }
